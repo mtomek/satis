@@ -42,7 +42,7 @@
         "ext-zip": "*",
         "composer/composer": "^2.11.0",
         "composer-plugin-api": "^2.11",
-        "symfony/console": "^7.4.13",
+        "symfony/console": "^7.4.13 || ^8.2",
         "twig/twig": "^3.30.0",
         "twig/html-extra": "^3.29.0",
         "react/promise": "^3.3"
